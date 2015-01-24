@@ -6,7 +6,7 @@ executed is provided in the `GeekModule` object. (eg. Supported GeekServer versi
 
 GeekModule hierachy
 ===
-```JSON
+```JavaScript
 "GeekModule": {
 	"GeekServerVersion": "" // The minimal required version of GeekServer to load this module, written in NPM versioning style.
 	"RequiresMainframeReload": true // True if this module requires the server's mainframe to be reloaded.
